@@ -30,4 +30,4 @@ An interactive dashboard was created to present important insights in a clear an
 ## Project Outcome
 This project helped me gain practical experience in data analysis, data visualization, and dashboard creation using Excel. It also helped me understand how raw data can be converted into meaningful business insights.
 
-Author:* Eekshitha kalam
+*Author:* Eekshitha kalam
